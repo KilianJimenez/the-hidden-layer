@@ -1,6 +1,6 @@
 +++
 date = '2025-12-27T09:48:20+01:00'
-draft = true
+draft = false
 title = 'Contacta'
 +++
 
