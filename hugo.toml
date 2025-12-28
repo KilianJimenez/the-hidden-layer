@@ -35,7 +35,7 @@ style = "github-dark"
   hidecolorschemetoggle = false
 
   # customCSS = ["css/custom.css"]
-  # customSCSS = ["scss/custom.scss"]
+  customSCSS = ["sass/custom.scss"]
   # customJS = ["js/custom.js"]
 
 [taxonomies]
