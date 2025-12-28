@@ -1,0 +1,8 @@
+name = "the-hidden-layer"
+compatibility_date = "2025-12-28"
+
+[build]
+command = "hugo"
+
+[assets]
+directory = "./public"
