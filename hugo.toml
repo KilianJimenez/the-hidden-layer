@@ -10,7 +10,7 @@ pagerSize = 6
 
 [services]
 [services.disqus]
-shortname = "Wurz9"
+shortname = "unseen-agora"
 
 [markup.highlight]
 style = "github-dark"
