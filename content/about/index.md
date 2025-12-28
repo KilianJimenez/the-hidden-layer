@@ -4,7 +4,7 @@ draft = true
 title = 'Sobre mí'
 +++
 
-Aunque ya hablo sobre este proyecto en mi primer artículo de [The Hidden Layer](/posts/life/my-first-post/) creía necesario hablar un poco más sobre quien soy y darme a conocer.
+Aunque ya hablo sobre este proyecto en mi primer artículo de [The Unseen Layer](/posts/life/my-first-post/) creía necesario hablar un poco más sobre quien soy y darme a conocer.
 
 ![Kilian Jiménez smiling at the camera in a casual setting, conveying warmth and approachability](/images/about.jpeg "About me")
 

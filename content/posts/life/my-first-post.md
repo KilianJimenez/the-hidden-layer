@@ -1,7 +1,7 @@
 +++ 
 draft = false
 date = 2025-12-17T23:34:55+01:00
-title = "The Hidden Layer"
+title = "The Unseen Layer"
 description = "Por algo debo empezar"
 slug = ""
 authors = []

@@ -1,5 +1,5 @@
-baseurl = "http://www.example.com"
-title = "The Hidden Layer"
+baseurl = "http://www.theunseenlayer.com"
+title = "The Unseen Layer"
 theme = "hugo-coder"
 languagecode = "es"
 defaultcontentlanguage = "es"
