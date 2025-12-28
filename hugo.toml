@@ -1,0 +1,88 @@
+baseurl = "http://www.example.com"
+title = "The Hidden Layer"
+theme = "hugo-coder"
+languagecode = "es"
+defaultcontentlanguage = "es"
+
+
+[pagination]
+pagerSize = 6
+
+[services]
+[services.disqus]
+shortname = "Wurz9"
+
+[markup.highlight]
+style = "github-dark"
+
+[params]
+  author = "Kilian Jiménez"
+  info = "Thoughts from beneath the obvious"
+  description = "Mi blog personal sobre QA, cine, Fórmula 1 y mucho más"
+  keywords = "blog,developer,personal"
+  avatarURL = "images/profile.jpeg"
+  #gravatar = "john.doe@example.com"
+
+  faviconSVG = "/img/favicon.svg"
+  favicon_32 = "/img/favicon-32x32.png"
+  favicon_16 = "/img/favicon-16x16.png"
+
+  since = 2026
+
+  enableTwemoji = true
+
+  colorScheme = "auto"
+  hidecolorschemetoggle = false
+
+  # customCSS = ["css/custom.css"]
+  # customSCSS = ["scss/custom.scss"]
+  # customJS = ["js/custom.js"]
+
+[taxonomies]
+  category = "categories"
+  series = "series"
+  tag = "tags"
+  author = "authors"
+
+# Social links
+[[params.social]]
+  name = "Github"
+  icon = "fa-brands fa-github fa-2x"
+  weight = 1
+  url = "https://github.com/KilianJimenez/"
+[[params.social]]
+  name = "LinkedIn"
+  icon = "fa-brands fa-linkedin fa-2x"
+  weight = 2
+  url = "https://www.linkedin.com/in/kilian-jimenez/"
+[[params.social]]
+  name = "Instagram"
+  icon = "fa-brands fa-instagram fa-2x"
+  weight = 3
+  url = "https://www.instagram.com/kilianjc9/"
+
+# Menu links
+[[menu.main]]
+  name = "Blog"
+  weight = 1
+  url  = "posts/"
+[[menu.main]]
+  name = "About"
+  weight = 2
+  url = "about/about"
+
+# Traducciones
+[[languages.es.menu.main]]
+name = "Sobre mí"
+weight = 2
+url = "/about"
+
+[[languages.es.menu.main]]
+name = "Blog"
+weight = 1
+url = "posts/"
+
+[[languages.es.menu.main]]
+name = "Contacta"
+weight = 3
+url = "contact/"
