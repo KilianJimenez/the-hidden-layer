@@ -1,4 +1,4 @@
-baseurl = "https://www.theunseenlayer.com"
+baseurl = "https://theunseenlayer.com"
 title = "The Unseen Layer"
 theme = "hugo-coder"
 languagecode = "es"

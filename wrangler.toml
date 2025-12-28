@@ -6,3 +6,7 @@ command = "hugo"
 
 [assets]
 directory = "./public"
+
+[[routes]]
+pattern = "theunseenlayer.com"
+custom_domain = true
