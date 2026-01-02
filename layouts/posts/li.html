@@ -1,0 +1,10 @@
+<li>
+  <span class="date">{{ .Date | time.Format (.Site.Params.dateFormat | default "January 2, 2006" ) }} </span>
+  <a class="category" href="{{ .Site.BaseURL }}categories/{{ with .Params.categories }}{{ index . 0 }}{{ end }}">
+        {{ with .Params.categories }}
+          {{ index . 0 | upper }}
+        {{ end }}
+  </a>
+  <span class="separator">&nbsp;->&nbsp;</span>
+  <a class="title" href="{{ .Params.externalLink | default .RelPermalink }}">{{ .Title }}</a>
+</li>

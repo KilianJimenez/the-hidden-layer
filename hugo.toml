@@ -23,9 +23,9 @@ style = "github-dark"
   avatarURL = "images/profile.jpeg"
   #gravatar = "john.doe@example.com"
 
-  faviconSVG = "/img/favicon.svg"
-  favicon_32 = "/img/favicon-32x32.png"
-  favicon_16 = "/img/favicon-16x16.png"
+  faviconSVG = "/images/logos/favicon.svg"
+  favicon_32 = "/images/logos/favicon-32x32.png"
+  favicon_16 = "/images/logos/favicon-16x16.png"
 
   since = 2026
 

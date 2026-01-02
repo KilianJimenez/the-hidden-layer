@@ -4,7 +4,7 @@ date = 2025-12-30T19:17:36+01:00
 title = "¿Qué es QA Automation?"
 description = "Respondo a la eterna pregunta que me hacen en todas las cenas familiares y con amigos"
 slug = ""
-authors = []
+authors = "Kilian Jiménez"
 tags = ["#qa","#qa-automation"]
 categories = ["qa"]
 +++
@@ -14,7 +14,7 @@ categories = ["qa"]
 
 {{< notice note >}} En este post trato de explicar mi profesión a cualquiera que no pertenezca al mundo del desarrollo de software. Si trabajas en el ámbito del desarrollo de software las siguientes líneas no te aportarán demasiado, no obstante te invito a que lo leas de todas formas, siempre hay algo que se puede aprender o alguna creencia que se puede desmitificar. {{< /notice >}}
 
-![](/images/qa/que-es-qa-lunch.png "Que es QA")
+!["Imagen generada por IA de tres personas comiendo mientras uno de ellos explica en qué consiste QA"](/images/qa/que-es-qa-lunch.png "Que es QA")
 
 No falla. No hay comida, cena o encuentro que haga con familiares, amigos o nuevos contactos donde no surja el que es hoy por hoy el mayor misterio de la humanidad:
 
@@ -48,7 +48,7 @@ Entonces se te ocurre una idea: Resulta que eres un "manitas" capaz de diseñar 
 
 ### De evaluar el plato a mirar a la cocina - ¿Cómo mejoramos la calidad de nuestros platos? (QA Automation)
 
-![](/images/qa/kitchen.jpg "La calidad en la cocina")
+!["Una imagen de una cocina con dos cocineros cocinando"](/images/qa/kitchen.jpg "La calidad en la cocina")
 
 Con el tiempo tú y tu robot sois tremendamente eficientes y eres capaz de evaluar muchísimos platos y aspectos diferentes según lo requiere el dueño del restaurante. Sin embargo te percatas de que con bastante frecuencia tienes que devolver los platos a cocina porque estos no están cumpliendo con las exigencias demandadas. Te acercas a la cocina para preguntar qué está ocurriendo y descubres algunos problemas:
 

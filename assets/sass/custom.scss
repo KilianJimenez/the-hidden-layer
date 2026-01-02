@@ -18,6 +18,35 @@
   }
 }
 
+.list {
+  ul {
+    li {
+      a.category {
+        display: inline-block;
+        flex: 0.11;
+        width: 20rem;
+        text-align: left;
+
+        @media only screen and (max-width: 768px) {
+          display: inline;
+          text-align: left;
+          margin-left: 3rem;
+        }
+      }
+
+      span.separator {
+        display: inline-block;
+        margin-left: 1rem;
+        margin-right: 1rem;
+
+        @media only screen and (max-width: 768px) {
+          display: inline;
+        }
+      }
+    }
+  }
+} 
+
 body.colorscheme-dark .content {
   article {
     .post-content img {
