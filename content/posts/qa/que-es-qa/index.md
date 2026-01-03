@@ -7,7 +7,7 @@ slug = ""
 authors = "Kilian Jiménez"
 tags = ["#qa","#qa-automation"]
 categories = ["qa"]
-featuredImage = "/images/qa/que-es-qa-lunch.png"
+featuredImage = "posts/qa/que-es-qa/que-es-qa-lunch.jpeg"
 disableComments = true
 +++
 
@@ -33,7 +33,7 @@ Imagina la construcción de un restaurante que se está preparando para su apert
 2. Que los platos se pueden comer y que estos estén ricos.
 3. Por último, el dueño también quiere que cada plato esté perfectamente presentado.
 
-!["Un plato gourmet bellamente presentado sobre un plato blanco, con ingredientes coloridos artísticamente dispuestos y decorados con guarniciones, sobre una mesa de madera con iluminación natural suave creando una atmósfera de comedor elegante"](/images/qa/dish.jpg "Pruebas sobre el plato")
+!["Un plato gourmet bellamente presentado sobre un plato blanco, con ingredientes coloridos artísticamente dispuestos y decorados con guarniciones, sobre una mesa de madera con iluminación natural suave creando una atmósfera de comedor elegante"](dish.jpg "Pruebas sobre el plato")
 
 Tú debes evaluar cada uno de esos aspectos, si por ejemplo te presentan correctamente un plato que se puede comer y está rico pero el cocinero en lugar de prepararte un potaje con garbanzos como quería el dueño te ha dado para comer una lubina con patatas lo tendrás que devolver. "Esto debía ser un potaje con garbanzos, no una lubina con patatas". El cocinero tendrá que volver a realizar el plato y tendrá que cumplir los 3 aspectos anteriores.
 
@@ -47,7 +47,7 @@ Entonces se te ocurre una idea: Resulta que eres un "manitas" capaz de diseñar 
 
 ### De evaluar el plato a mirar a la cocina - ¿Cómo mejoramos la calidad de nuestros platos? (QA Automation)
 
-!["Una imagen de una cocina con dos cocineros cocinando"](/images/qa/kitchen.jpg "La calidad en la cocina")
+!["Una imagen de una cocina con dos cocineros cocinando"](kitchen.jpg "La calidad en la cocina")
 
 Con el tiempo tú y tu robot sois tremendamente eficientes y eres capaz de evaluar muchísimos platos y aspectos diferentes según lo requiere el dueño del restaurante. Sin embargo te percatas de que con bastante frecuencia tienes que devolver los platos a cocina porque estos no están cumpliendo con las exigencias demandadas. Te acercas a la cocina para preguntar qué está ocurriendo y descubres algunos problemas:
 
