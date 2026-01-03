@@ -1,5 +1,5 @@
 +++ 
-draft = true
+draft = false
 date = 2025-12-30T19:17:36+01:00
 title = "¿Qué es QA Automation?"
 description = "Respondo a la eterna pregunta que me hacen en todas las cenas familiares y con amigos"
@@ -7,20 +7,19 @@ slug = ""
 authors = "Kilian Jiménez"
 tags = ["#qa","#qa-automation"]
 categories = ["qa"]
+featuredImage = "/images/qa/que-es-qa-lunch.png"
+disableComments = true
 +++
 
 ## A qué me dedico... la eterna pregunta
 
-
 {{< notice note >}} En este post trato de explicar mi profesión a cualquiera que no pertenezca al mundo del desarrollo de software. Si trabajas en el ámbito del desarrollo de software las siguientes líneas no te aportarán demasiado, no obstante te invito a que lo leas de todas formas, siempre hay algo que se puede aprender o alguna creencia que se puede desmitificar. {{< /notice >}}
-
-!["Imagen generada por IA de tres personas comiendo mientras uno de ellos explica en qué consiste QA"](/images/qa/que-es-qa-lunch.png "Que es QA")
 
 No falla. No hay comida, cena o encuentro que haga con familiares, amigos o nuevos contactos donde no surja el que es hoy por hoy el mayor misterio de la humanidad:
 
-- Pero... ¿Tú qué haces exactamente?
-- ¿Qué es eso de QA?
-- Oye, ¿pero tú sabes hackear?
+- "Pero... ¿Tú qué haces exactamente?"
+- "¿Qué es eso de QA?"
+- "Oye, ¿pero tú sabes hackear?"
 
 No os voy a culpar. El mundo evoluciona rápidamente y surgen nuevos trabajos y profesiones continuamente. Antes decías que eras bombero, futbolista o médico y la gente entendía perfectamente lo que hacías. Ahora tenemos *influencers*, *data analysts*, *youtubers*, *community managers* e incluso *cloud engineers* (ingenieros de la nube, que poco tienen que ver con el hombre del tiempo). QA o QA Automation es algo más antiguo de lo que parece, pero no obstante pertenece al mundo del desarrollo de software que aunque cada vez puede sonar con más frecuencia sigue siendo un poco desconocido en nuestros días.
 

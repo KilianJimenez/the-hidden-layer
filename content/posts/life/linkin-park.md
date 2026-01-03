@@ -9,12 +9,11 @@ tags = ["#musica","#linkinpark"]
 categories = ["life"]
 externalLink = ""
 series = []
+featuredImage = "https://cdn.sanity.io/images/x6mh5oiy/production/36b35304ed121ff7e29f333a450fea9628a42bfd-1920x1280.jpg"
 +++
 ## Una luz más… que se apaga para mí
 
-Linkin Park ha regresado con energías renovadas, nuevo contenido y más conciertos… Pero todo eso ya ha pasado para mí. No sois vosotros chicos, esta vez soy yo.
-
-!["Linkin Park posando con la nueva integrante, Emily Armstrong"](https://cdn.sanity.io/images/x6mh5oiy/production/36b35304ed121ff7e29f333a450fea9628a42bfd-1920x1280.jpg)
+["Linkin Park"](https://loudwire.com/linkin-park-are-back-new-singer-band-lineup-revealed/ "Linkin park anuncia su regreso") ha regresado con energías renovadas, nuevo contenido y más conciertos… Pero todo eso ya ha pasado para mí. No sois vosotros chicos, esta vez soy yo.
 
 Una de las letras de ‘*One More Light*’ del álbum homónimo dicta así: “*¿A quién le importa si el tiempo de alguien acaba, si un momento es todo lo que somos? Bueno, a mí sí”*. La canción impacta de forma mucho más radical cuando meses después Chester Bennington, quien compuso esta canción por el suicidio de su amigo íntimo Chris Cornell, decide quitarse la vida tras estar sumido en una profunda depresión. Chester perdió la vida y con ella también lo hacía la banda Linkin Park que aunque Mike Shinoda fuera el fundador y una de las voces principales de la misma esta se sumió en un profundo silencio y tristeza. Nada volvería a ser igual y tanto miembros como fans alrededor del mundo lo sabíamos perfectamente.
 
@@ -32,7 +31,9 @@ Sin duda yo he cambiado evidentemente pero no estrictamente en gusto musical. Si
 
 !["Vessel, cantante de la banda Sleep Token, en un escenario cantando en directo"](https://www.earpeace.com/cdn/shop/articles/dark_romance_blog.png?v=1761673742)
 
-Aquí debo hacer mención a otro de los grupos que me han marcado desde estos últimos años: **Sleep Token**, una banda que aunque no es estrictamente similar al "Nu Metal" de Linkin Park sí que es cierto que superan con creces el nivel de producción musical de estos segundos. Nada tienen que ver, pero sin querer encuentro similitudes a un nivel de emociones. Vessel ha sido capaz de tocar mi alma del mismo modo en el que Chester supo ser mi voz cuando tenía 12 años. Y aunque para mí Chester sigue estando a un nivel superlativo como vocalista sí que siento que Sleep Token como conjunto llena de color muchas más facetas de mi vida, me completa y lo más importante, me emociona como nunca antes me había emocionado escuchando una canción de metal.
+### 'Worship'
+
+Aquí debo hacer mención a otro de los grupos que me han marcado desde estos últimos años: **["Sleep Token"](https://loudwire.com/sleep-token-caramel-new-york-times-best-songs-2025/)**, una banda que aunque no es estrictamente similar al "Nu Metal" de Linkin Park sí que es cierto que superan con creces el nivel de producción musical de estos segundos. Nada tienen que ver, pero sin querer encuentro similitudes a un nivel de emociones. Vessel ha sido capaz de tocar mi alma del mismo modo en el que Chester supo ser mi voz cuando tenía 12 años. Y aunque para mí Chester sigue estando a un nivel superlativo como vocalista sí que siento que Sleep Token como conjunto llena de color muchas más facetas de mi vida, me completa y lo más importante, me emociona como nunca antes me había emocionado escuchando una canción de metal.
 
 Me gustaría describir como fue para mí la primera vez que escuché ‘*Emergence*’, el primer single anunciado del álbum **Even in Arcadia** de Sleep Token. El álbum anterior **Take me Back to Eden** es un ejercicio salvaje de producción musical radicalmente diferente al que hoy en día te encuentras en la “nueva generación” de bandas de metal de esta época de los 2020. Tenía altas expectativas de escuchar ese primer single así que me tomé mi tiempo. Antes de empezar a trabajar y después de desayunar me puse la canción en Youtube, preparé la canción, conecté los altavoces a la tele y me senté en el sofá. Empiezo a escuchar la voz de Vessel atravesándome no solo mis oídos sino todo mi cuerpo y después el resto de instrumentos hasta llegar a un nivel de sintonía pleno con la canción. Pero lo mejor llegó al final. Quién no haya escuchado esta canción le recomiendo que deje de leer este artículo ahora mismo y lo haga.
 
