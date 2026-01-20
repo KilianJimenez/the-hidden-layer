@@ -1,0 +1,14 @@
+<div class="facts">
+  <span class="title">
+    <i class="fa-solid fa-film"></i> {{ .Page.Params.originalTitle }} </span>
+  <span class="director">
+    <i class="fa-solid fa-user"></i> <a href="https://www.imdb.com/name/{{ .Page.Params.directorIMDB }}/" target="_blank">{{ .Page.Params.director }}</a> </span>
+  <span class="release">
+    <i class="fa-regular fa-calendar-days"></i> {{ .Page.Params.releaseYear }} </span>
+  <span class="genre">
+    <i class="fa-solid fa-clapperboard"></i> {{ .Page.Params.genre }} </span>
+  <span class="runtime">
+    <i class="fa-solid fa-hourglass-end"></i> {{ .Page.Params.runtime }} </span>
+  <span class="rating">
+    <i class="fa-solid fa-star"></i> {{ .Page.Params.rating }}/10 </span>
+</div>

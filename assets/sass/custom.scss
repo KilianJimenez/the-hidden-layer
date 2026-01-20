@@ -59,3 +59,69 @@ body.colorscheme-dark .content {
     }
   }
 }
+
+// Estilos para ficha técnica
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem 2.5rem;
+  background: rgba(245, 245, 245, 0.85);
+  border-radius: 14px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+  padding: 1.2rem 2rem;
+  margin: 2.5rem 0 2.5rem 0;
+  font-size: 1.08rem;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  color: #23272f;
+  align-items: center;
+  justify-content: flex-start;
+}
+.facts span {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  padding: 0.2rem 0.7rem 0.2rem 0;
+}
+.facts i {
+  color: #b48ead;
+  font-size: 1.1em;
+  margin-right: 0.3em;
+}
+.facts .title {
+  font-size: 1.18rem;
+  font-weight: 600;
+  color: #5e81ac;
+}
+.facts .rating {
+  color: #e5b700;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .facts {
+    flex-direction: column;
+    gap: 0.7rem 0;
+    padding: 1rem 1rem;
+    font-size: 1rem;
+  }
+  .facts span {
+    padding: 0.1rem 0;
+  }
+}
+
+body.colorscheme-dark .facts {
+  background: rgba(36, 39, 46, 0.92);
+  color: #eceff4;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.22);
+}
+body.colorscheme-dark .facts .title {
+  color: #88c0d0;
+}
+body.colorscheme-dark .facts i {
+  color: #d8b4e2;
+}
+body.colorscheme-dark .facts .rating {
+  color: #ffe066;
+}
