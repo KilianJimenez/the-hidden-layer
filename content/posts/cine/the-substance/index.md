@@ -1,6 +1,6 @@
 +++ 
-draft = true
-date = 2026-01-13T22:47:37+01:00
+draft = false
+date = 2026-01-18T22:47:37+01:00
 title = "Plano Subjetivo: La Sustancia (2024)"
 description = "Mi opinión sobre La Sustancia (Coralie Fargeat, 2024)"
 slug = ""
