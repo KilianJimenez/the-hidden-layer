@@ -20,6 +20,12 @@
         text-decoration: underline;
       }
     }
+    blockquote {
+      margin-block-start: 1.5em;
+      margin-block-end: 1.5em;
+      color: darkcyan;
+      font-weight: 600;
+    }
   }
 }
 
