@@ -1,6 +1,6 @@
 +++ 
-draft = true
-date = 2026-01-30T00:32:29+01:00
+draft = false
+date = 2026-02-02T08:00:29+01:00
 title = "La IA no resolverá tus problemas de calidad"
 description = "La IA no resolverá tus problemas de calidad"
 slug = ""
