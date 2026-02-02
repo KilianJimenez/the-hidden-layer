@@ -8,6 +8,7 @@ authors = "Kilian Jiménez"
 tags = ["#qa","#qa-automation","#ia"]
 categories = ["qa"]
 featuredImage = "posts/qa/la-ia-no-resolvera-tus-problemas/header.png"
+disableComments = true
 externalLink = ""
 series = []
 +++
