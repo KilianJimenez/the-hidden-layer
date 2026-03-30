@@ -2,12 +2,12 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
     "name": "Kilian Jiménez Casado",
-    "label": "Senior QA Automation",
+    "label": "Principal Quality Engineer | AI-Driven Test Automation | QA Architect",
     "image": "",
     "email": "kilianjc91@gmail.com",
     "phone": "+34 697 36 73 08",
     "url": "https://theunseenlayer.com",
-    "summary": "Applying as QA Automation in software development projects. I am passionate about enhancing the testing process, to involve automation within the process extracting the most of it, and to make automation testing relevant for the team. With experience in QA and programming since 2017 and QA automation since 2020, I'm feeling capable to face any challenge, becoming an active key in the working team and helping it to achieve the set goals.",
+    "summary": "I'm a Quality Engineering leader and AI-driven test automation specialist with experience designing scalable quality systems for modern product teams.\n\nSince 2017, I've been focused on building automation and quality strategies that enable teams to ship reliable software across web, mobile and API platforms. My work combines deep technical expertise in test automation with a strong focus on engineering culture, CI/CD integration and scalable quality processes.\n\nI've led QA initiatives as a technical leader for small to medium-size teams, helping product organizations evolve from traditional QA approaches to modern Quality Engineering practices where testing, automation and delivery are tightly integrated.\n\nA key focus of my recent work is applying AI to the quality engineering workflow. I designed and built a multi-platform test automation framework (web + native mobile) enhanced with AI agents that support QA workflows end-to-end: requirement refinement and test design, assisted exploratory and manual testing, automated test generation, test maintenance and refactoring, and quality auditing of automation suites.\n\nI'm particularly interested in working with scaleups, product companies and AI-driven organizations that want to rethink how quality engineering works in the era of AI.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -30,19 +30,19 @@
   },
   "work": [
     {
-      "name": "Apiumhub S.L.",
-      "location": "Barcelona / Manacor (Remote), Spain",
-      "description": "Mango Project",
-      "position": "Senior QA Automation",
-      "url": "https://apiumhub.com",
+      "name": "Plain Concepts",
+      "location": "Remote, Spain",
+      "description": "",
+      "position": "Principal Quality Engineer",
+      "url": "https://www.plainconcepts.com",
       "startDate": "2024-10-01",
       "endDate": "",
-      "summary": "Automation technical support in transversal QA teams. Worked at E2E and integration levels (web & mobile). Collaborated with business squads on automation strategy.",
+      "summary": "Leading quality engineering initiatives combining AI-driven automation with scalable QA strategies. Designing multi-platform test automation frameworks enhanced with AI agents that support QA workflows end-to-end.",
       "highlights": [
-        "Automation technical support in transversal QA teams",
-        "Worked at E2E and integration levels (web & mobile)",
-        "Collaborated with business squads on automation strategy",
-        "Mentored QA team members"
+        "Designed and built a multi-platform test automation framework (web + native mobile) enhanced with AI agents",
+        "AI-assisted workflows: requirement refinement, test design, automated test generation and maintenance",
+        "Driving Quality Engineering culture across product teams",
+        "CI/CD integration and scalable quality processes"
       ]
     },
     {

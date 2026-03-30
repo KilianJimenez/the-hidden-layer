@@ -96,7 +96,9 @@
     <article class="cv-main">
       {{ with $cv.basics.summary }}
         <section class="cv-section">
-          <p class="cv-summary">{{ . }}</p>
+          <div class="cv-summary">
+            {{ . | replaceRE "\n\n" "</p><p>" | replaceRE "\n" "<br>" | printf "<p>%s</p>" | safeHTML }}
+          </div>
         </section>
       {{ end }}
 
