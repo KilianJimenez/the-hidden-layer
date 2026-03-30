@@ -1,3 +1,19 @@
+// Variables del tema hugo-coder (light)
+$bg-color: #fafafa !default;
+$fg-color: #212121 !default;
+$alt-bg-color: #e0e0e0 !default;
+$alt-fg-color: #000 !default;
+$darker-alt-bg-color: #ccc !default;
+$link-color: #1565c0 !default;
+
+// Variables del tema hugo-coder (dark)
+$bg-color-dark: #212121 !default;
+$fg-color-dark: #dadada !default;
+$alt-bg-color-dark: #424242 !default;
+$alt-fg-color-dark: #dadada !default;
+$lighter-alt-bg-color-dark: #4f4f4f !default;
+$link-color-dark: #42a5f5 !default;
+
 .content {
   article {
     p {
@@ -130,4 +146,454 @@ body.colorscheme-dark .facts i {
 }
 body.colorscheme-dark .facts .rating {
   color: #ffe066;
+}
+
+/* NEWSLETTER */
+
+.newsletter-container {
+  background: var(--background-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 2rem;
+  margin: 2rem 0;
+  text-align: center;
+}
+
+.newsletter-form h3 {
+  margin-top: 0;
+  font-size: 1.4rem;
+}
+
+.newsletter-input-group {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+
+.newsletter-input-group input[type="email"] {
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  background: var(--background);
+  color: var(--color);
+  font-size: 1rem;
+  min-width: 250px;
+}
+
+.newsletter-input-group button {
+  padding: 0.6rem 1.2rem;
+  background: var(--accent-color);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.newsletter-input-group button:hover {
+  opacity: 0.85;
+}
+
+// ─────────────────────────────────────────────────────────────
+// CV LAYOUT
+// ─────────────────────────────────────────────────────────────
+
+.cv-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 2.5rem;
+  align-items: start;
+  padding-top: 2rem;
+  padding-bottom: 4rem;
+  max-width: 1100px;
+
+  @media (max-width: 900px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+// ── Sidebar ──────────────────────────────────────────────────
+
+.cv-sidebar {
+  position: sticky;
+  top: 2rem;
+
+  @media (max-width: 900px) {
+    position: static;
+  }
+}
+
+.cv-sidebar__inner {
+  background-color: $alt-bg-color;
+  border-radius: 12px;
+  padding: 1.8rem 1.4rem;
+
+  body.colorscheme-dark & {
+    background-color: $alt-bg-color-dark;
+  }
+}
+
+.cv-sidebar__avatar {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+
+  img {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border: 3px solid $darker-alt-bg-color;
+
+    body.colorscheme-dark & {
+      border-color: $lighter-alt-bg-color-dark;
+    }
+  }
+}
+
+.cv-sidebar__name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-align: center;
+  margin: 0 0 0.3rem;
+  color: $alt-fg-color;
+
+  body.colorscheme-dark & {
+    color: $alt-fg-color-dark;
+  }
+}
+
+.cv-sidebar__label {
+  font-size: 0.85rem;
+  text-align: center;
+  color: $link-color;
+  font-weight: 600;
+  margin: 0 0 1.2rem;
+
+  body.colorscheme-dark & {
+    color: $link-color-dark;
+  }
+}
+
+.cv-sidebar__details {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+  font-size: 0.82rem;
+
+  li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+    word-break: break-word;
+  }
+
+  i {
+    color: $link-color;
+    margin-top: 0.15em;
+    flex-shrink: 0;
+    width: 14px;
+    text-align: center;
+
+    body.colorscheme-dark & {
+      color: $link-color-dark;
+    }
+  }
+}
+
+.cv-sidebar__profiles {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.cv-sidebar__profile-link {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.82rem;
+  text-decoration: none;
+  color: $fg-color;
+
+  body.colorscheme-dark & {
+    color: $fg-color-dark;
+  }
+
+  &:hover {
+    color: $link-color;
+
+    body.colorscheme-dark & {
+      color: $link-color-dark;
+    }
+  }
+}
+
+.cv-sidebar__profile-icon {
+  display: flex;
+  align-items: center;
+  width: 18px;
+  flex-shrink: 0;
+
+  svg {
+    width: 16px;
+    height: 16px;
+    fill: currentColor;
+  }
+}
+
+.cv-sidebar__divider {
+  border: none;
+  border-top: 1px solid $darker-alt-bg-color;
+  margin: 1.2rem 0;
+
+  body.colorscheme-dark & {
+    border-top-color: $lighter-alt-bg-color-dark;
+  }
+}
+
+.cv-sidebar__section {
+  margin-bottom: 1.2rem;
+}
+
+.cv-sidebar__section-title {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: $link-color;
+  margin: 0 0 0.6rem;
+
+  body.colorscheme-dark & {
+    color: $link-color-dark;
+  }
+
+  i {
+    margin-right: 0.3em;
+  }
+}
+
+.cv-sidebar__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 0.82rem;
+
+  li {
+    margin-bottom: 0.35rem;
+    line-height: 1.4;
+  }
+}
+
+// ── Main content ─────────────────────────────────────────────
+
+.cv-main {
+  min-width: 0;
+}
+
+.cv-summary {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: $fg-color;
+  border-left: 3px solid $link-color;
+  padding-left: 1rem;
+  margin-bottom: 2rem;
+  font-style: italic;
+
+  body.colorscheme-dark & {
+    color: $fg-color-dark;
+    border-left-color: $link-color-dark;
+  }
+}
+
+.cv-section {
+  margin-bottom: 2.5rem;
+}
+
+.cv-section__title {
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: $link-color;
+  border-bottom: 2px solid $alt-bg-color;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.4rem;
+
+  body.colorscheme-dark & {
+    color: $link-color-dark;
+    border-bottom-color: $alt-bg-color-dark;
+  }
+
+  i {
+    margin-right: 0.4em;
+  }
+}
+
+.cv-item {
+  margin-bottom: 1.6rem;
+  padding-bottom: 1.6rem;
+  border-bottom: 1px solid $alt-bg-color;
+
+  body.colorscheme-dark & {
+    border-bottom-color: $alt-bg-color-dark;
+  }
+
+  &:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+
+.cv-item__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.5rem;
+}
+
+.cv-item__title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.cv-item__position {
+  font-weight: 700;
+  font-size: 1rem;
+  color: $alt-fg-color;
+
+  body.colorscheme-dark & {
+    color: $alt-fg-color-dark;
+  }
+}
+
+.cv-item__description-tag {
+  display: inline-block;
+  font-size: 0.73rem;
+  background-color: $alt-bg-color;
+  border-radius: 4px;
+  padding: 0.1rem 0.5rem;
+  color: $fg-color;
+  width: fit-content;
+
+  body.colorscheme-dark & {
+    background-color: $lighter-alt-bg-color-dark;
+    color: $fg-color-dark;
+  }
+}
+
+.cv-item__meta-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.2rem;
+  flex-shrink: 0;
+
+  @media (max-width: 600px) {
+    align-items: flex-start;
+  }
+}
+
+.cv-item__dates {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: $link-color;
+  white-space: nowrap;
+
+  body.colorscheme-dark & {
+    color: $link-color-dark;
+  }
+}
+
+.cv-item__company {
+  font-size: 0.82rem;
+  color: $fg-color;
+  text-align: right;
+
+  body.colorscheme-dark & {
+    color: $fg-color-dark;
+  }
+
+  @media (max-width: 600px) {
+    text-align: left;
+  }
+}
+
+.cv-item__summary {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  margin: 0.4rem 0;
+}
+
+.cv-item__highlights {
+  font-size: 0.85rem;
+  margin: 0.5rem 0 0 0;
+  padding-left: 1.2rem;
+  line-height: 1.6;
+
+  li {
+    margin-bottom: 0.2rem;
+  }
+}
+
+// ── Skills grid ───────────────────────────────────────────────
+
+.cv-skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.cv-skill-group {
+  background-color: $alt-bg-color;
+  border-radius: 8px;
+  padding: 0.9rem 1rem;
+
+  body.colorscheme-dark & {
+    background-color: $alt-bg-color-dark;
+  }
+}
+
+.cv-skill-group__name {
+  display: block;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: $alt-fg-color;
+
+  body.colorscheme-dark & {
+    color: $alt-fg-color-dark;
+  }
+}
+
+.cv-skill-group__level {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: $link-color;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 0.15rem;
+
+  body.colorscheme-dark & {
+    color: $link-color-dark;
+  }
+}
+
+.cv-skill-group__keywords {
+  font-size: 0.8rem;
+  line-height: 1.5;
+  margin: 0.4rem 0 0;
+  color: $fg-color;
+
+  body.colorscheme-dark & {
+    color: $fg-color-dark;
+  }
 }

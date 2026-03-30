@@ -1,0 +1,241 @@
+{{ define "title" }}
+  {{ .Title }} · {{ .Site.Title }}
+{{ end }}
+{{ define "content" }}
+  {{ $cv := index .Site.Data.json_resume .Site.Language.Lang }}
+  <section class="container cv-layout">
+
+    {{/* ── Sidebar sticky ── */}}
+    <aside class="cv-sidebar">
+      <div class="cv-sidebar__inner">
+        {{ with $cv.basics }}
+          {{ if .image }}
+            <div class="cv-sidebar__avatar">
+              <img src="{{ .image }}" alt="{{ .name }}" width="120" height="120" />
+            </div>
+          {{ end }}
+          <h1 class="cv-sidebar__name">{{ .name }}</h1>
+          <p class="cv-sidebar__label">{{ .label }}</p>
+
+          <ul class="cv-sidebar__details">
+            {{ with .location.city }}
+              <li>
+                <i class="fa-solid fa-location-dot"></i>
+                {{ . }}{{ with $cv.basics.location.region }}, {{ . }}{{ end }}
+              </li>
+            {{ end }}
+            {{ with .email }}
+              <li>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:{{ . }}">{{ . }}</a>
+              </li>
+            {{ end }}
+            {{ with .phone }}
+              <li>
+                <i class="fa-solid fa-phone"></i>
+                {{ . }}
+              </li>
+            {{ end }}
+            {{ with .url }}
+              <li>
+                <i class="fa-solid fa-globe"></i>
+                <a href="{{ . }}" target="_blank">{{ . | replaceRE "https?://" "" }}</a>
+              </li>
+            {{ end }}
+          </ul>
+
+          {{ with .profiles }}
+            <div class="cv-sidebar__profiles">
+              {{ range . }}
+                <a href="{{ .url }}" target="_blank" rel="noreferrer me" class="cv-sidebar__profile-link" title="{{ .network }}">
+                  {{ $path := printf "simple-icons/%s.svg" (lower .network) }}
+                  {{ $icon := resources.Get $path }}
+                  {{ if $icon }}
+                    <span class="cv-sidebar__profile-icon">{{ $icon.Content | safeHTML }}</span>
+                  {{ end }}
+                  <span class="cv-sidebar__profile-username">{{ .username }}</span>
+                </a>
+              {{ end }}
+            </div>
+          {{ end }}
+        {{ end }}
+
+        <hr class="cv-sidebar__divider" />
+
+        {{/* Languages */}}
+        {{ with $cv.languages }}
+          <div class="cv-sidebar__section">
+            <h3 class="cv-sidebar__section-title">
+              <i class="fa-solid fa-language"></i> Languages
+            </h3>
+            <ul class="cv-sidebar__list">
+              {{ range . }}
+                <li><strong>{{ .language }}</strong> — {{ .fluency }}</li>
+              {{ end }}
+            </ul>
+          </div>
+        {{ end }}
+
+        {{/* Interests */}}
+        {{ with $cv.interests }}
+          <div class="cv-sidebar__section">
+            <h3 class="cv-sidebar__section-title">
+              <i class="fa-solid fa-heart"></i> Interests
+            </h3>
+            <ul class="cv-sidebar__list">
+              {{ range . }}
+                <li>{{ .name }} — {{ delimit .keywords ", " }}</li>
+              {{ end }}
+            </ul>
+          </div>
+        {{ end }}
+      </div>
+    </aside>
+
+    {{/* ── Main content ── */}}
+    <article class="cv-main">
+      {{ with $cv.basics.summary }}
+        <section class="cv-section">
+          <p class="cv-summary">{{ . }}</p>
+        </section>
+      {{ end }}
+
+      {{/* Work */}}
+      {{ with $cv.work }}
+        <section class="cv-section">
+          <h2 class="cv-section__title">
+            <i class="fa-solid fa-briefcase"></i> Experiencia
+          </h2>
+          {{ range . }}
+            <div class="cv-item">
+              <div class="cv-item__header">
+                <div class="cv-item__title-group">
+                  <span class="cv-item__position">{{ .position }}</span>
+                  {{ with .description }}
+                    <span class="cv-item__description-tag">{{ . }}</span>
+                  {{ end }}
+                </div>
+                <div class="cv-item__meta-right">
+                  <span class="cv-item__dates">{{ .startDate | dateFormat "01/2006" }} — {{ if .endDate }}{{ .endDate | dateFormat "01/2006" }}{{ else }}<em>Presente</em>{{ end }}</span>
+                  <span class="cv-item__company">
+                    {{ if .url }}<a href="{{ .url }}" target="_blank">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}
+                    {{ with .location }} · {{ . }}{{ end }}
+                  </span>
+                </div>
+              </div>
+              {{ with .summary }}<p class="cv-item__summary">{{ . }}</p>{{ end }}
+              {{ with .highlights }}
+                <ul class="cv-item__highlights">
+                  {{ range . }}<li>{{ . }}</li>{{ end }}
+                </ul>
+              {{ end }}
+            </div>
+          {{ end }}
+        </section>
+      {{ end }}
+
+      {{/* Education */}}
+      {{ with $cv.education }}
+        <section class="cv-section">
+          <h2 class="cv-section__title">
+            <i class="fa-solid fa-graduation-cap"></i> Educación
+          </h2>
+          {{ range . }}
+            <div class="cv-item">
+              <div class="cv-item__header">
+                <div class="cv-item__title-group">
+                  <span class="cv-item__position">{{ .area }} ({{ .studyType }})</span>
+                </div>
+                <div class="cv-item__meta-right">
+                  <span class="cv-item__dates">{{ .startDate | dateFormat "01/2006" }} — {{ .endDate | dateFormat "01/2006" }}</span>
+                  <span class="cv-item__company">
+                    {{ if .url }}<a href="{{ .url }}" target="_blank">{{ .institution }}</a>{{ else }}{{ .institution }}{{ end }}
+                  </span>
+                </div>
+              </div>
+              {{ with .courses }}
+                <ul class="cv-item__highlights">
+                  {{ range . }}<li>{{ . }}</li>{{ end }}
+                </ul>
+              {{ end }}
+            </div>
+          {{ end }}
+        </section>
+      {{ end }}
+
+      {{/* Skills */}}
+      {{ with $cv.skills }}
+        <section class="cv-section">
+          <h2 class="cv-section__title">
+            <i class="fa-solid fa-code"></i> Habilidades
+          </h2>
+          <div class="cv-skills">
+            {{ range . }}
+              <div class="cv-skill-group">
+                <span class="cv-skill-group__name">{{ .name }}</span>
+                <span class="cv-skill-group__level">{{ .level }}</span>
+                <p class="cv-skill-group__keywords">{{ delimit .keywords " · " }}</p>
+              </div>
+            {{ end }}
+          </div>
+        </section>
+      {{ end }}
+
+      {{/* Publications */}}
+      {{ with $cv.publications }}
+        <section class="cv-section">
+          <h2 class="cv-section__title">
+            <i class="fa-solid fa-pen-nib"></i> Publicaciones
+          </h2>
+          {{ range . }}
+            <div class="cv-item">
+              <div class="cv-item__header">
+                <div class="cv-item__title-group">
+                  <span class="cv-item__position">
+                    {{ if .url }}<a href="{{ .url }}" target="_blank">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}
+                  </span>
+                </div>
+                <div class="cv-item__meta-right">
+                  <span class="cv-item__dates">{{ .releaseDate | dateFormat "01/2006" }}</span>
+                  <span class="cv-item__company">{{ .publisher }}</span>
+                </div>
+              </div>
+              {{ with .summary }}<p class="cv-item__summary">{{ . }}</p>{{ end }}
+            </div>
+          {{ end }}
+        </section>
+      {{ end }}
+
+      {{/* Projects */}}
+      {{ with $cv.projects }}
+        <section class="cv-section">
+          <h2 class="cv-section__title">
+            <i class="fa-solid fa-diagram-project"></i> Proyectos
+          </h2>
+          {{ range . }}
+            <div class="cv-item">
+              <div class="cv-item__header">
+                <div class="cv-item__title-group">
+                  <span class="cv-item__position">
+                    {{ if .url }}<a href="{{ .url }}" target="_blank">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}
+                  </span>
+                  {{ with .description }}<span class="cv-item__description-tag">{{ . }}</span>{{ end }}
+                </div>
+                <div class="cv-item__meta-right">
+                  <span class="cv-item__dates">{{ .startDate | dateFormat "01/2006" }}{{ if .endDate }} — {{ .endDate | dateFormat "01/2006" }}{{ end }}</span>
+                </div>
+              </div>
+              {{ with .highlights }}
+                <ul class="cv-item__highlights">
+                  {{ range . }}<li>{{ . }}</li>{{ end }}
+                </ul>
+              {{ end }}
+              {{ with .keywords }}<p class="cv-skill-group__keywords">{{ delimit . " · " }}</p>{{ end }}
+            </div>
+          {{ end }}
+        </section>
+      {{ end }}
+
+    </article>
+  </section>
+{{ end }}

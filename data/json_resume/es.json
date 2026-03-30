@@ -1,0 +1,282 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Kilian Jiménez Casado",
+    "label": "Senior QA Automation",
+    "image": "",
+    "email": "kilianjc91@gmail.com",
+    "phone": "+34 697 36 73 08",
+    "url": "https://theunseenlayer.com",
+    "summary": "Applying as QA Automation in software development projects. I am passionate about enhancing the testing process, to involve automation within the process extracting the most of it, and to make automation testing relevant for the team. With experience in QA and programming since 2017 and QA automation since 2020, I'm feeling capable to face any challenge, becoming an active key in the working team and helping it to achieve the set goals.",
+    "location": {
+      "address": "",
+      "postalCode": "",
+      "city": "Manacor",
+      "countryCode": "ES",
+      "region": "Balearic Islands"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "kilian-jimenez",
+        "url": "https://linkedin.com/in/kilian-jimenez"
+      },
+      {
+        "network": "GitHub",
+        "username": "KilianJimenez",
+        "url": "https://github.com/KilianJimenez"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Apiumhub S.L.",
+      "location": "Barcelona / Manacor (Remote), Spain",
+      "description": "Mango Project",
+      "position": "Senior QA Automation",
+      "url": "https://apiumhub.com",
+      "startDate": "2024-10-01",
+      "endDate": "",
+      "summary": "Automation technical support in transversal QA teams. Worked at E2E and integration levels (web & mobile). Collaborated with business squads on automation strategy.",
+      "highlights": [
+        "Automation technical support in transversal QA teams",
+        "Worked at E2E and integration levels (web & mobile)",
+        "Collaborated with business squads on automation strategy",
+        "Mentored QA team members"
+      ]
+    },
+    {
+      "name": "Apiumhub S.L.",
+      "location": "Remote, Spain",
+      "description": "Isotrol Project",
+      "position": "Senior QA Automation",
+      "url": "https://apiumhub.com",
+      "startDate": "2024-01-01",
+      "endDate": "2024-10-01",
+      "summary": "Created and maintained automation frameworks. Investigated optimal testing strategies. Led QA team and collaborated with business teams.",
+      "highlights": [
+        "Created and maintained automation frameworks",
+        "Investigated optimal testing strategies",
+        "Led QA team and collaborated with business teams"
+      ]
+    },
+    {
+      "name": "Apiumhub S.L.",
+      "location": "Remote, Spain",
+      "description": "Inditex Project",
+      "position": "Senior QA Automation",
+      "url": "https://apiumhub.com",
+      "startDate": "2023-03-01",
+      "endDate": "2024-01-01",
+      "summary": "Identified testing pain points and implemented improvements. Improved testing across SDLC. Defined smoke tests in CI/CD and acceptance tests in release environments.",
+      "highlights": [
+        "Identified testing pain points and implemented improvements",
+        "Improved testing across SDLC",
+        "Defined smoke tests in CI/CD and acceptance tests in release environments"
+      ]
+    },
+    {
+      "name": "Apiumhub S.L.",
+      "location": "Remote, Spain",
+      "description": "Bitpanda Project",
+      "position": "Senior QA Automation",
+      "url": "https://apiumhub.com",
+      "startDate": "2021-12-01",
+      "endDate": "2023-03-01",
+      "summary": "Multi-platform automation testing (Android, iOS, Web). Introduced mock services with Wiremock. Conducted workshops and supported the QA community.",
+      "highlights": [
+        "Multi-platform automation testing (Android, iOS, Web)",
+        "Introduced mock services (Wiremock)",
+        "Conducted workshops and supported QA community"
+      ]
+    },
+    {
+      "name": "Cegedim Group",
+      "location": "Remote, Spain",
+      "description": "Healthcare software company",
+      "position": "QA Automation & Manual Tester",
+      "url": "https://www.cegedim.com",
+      "startDate": "2020-06-01",
+      "endDate": "2021-12-01",
+      "summary": "Automated 100+ tests, defined 300+ test cases, detected 200+ bugs and maintained >90% regression success rate.",
+      "highlights": [
+        "Automated 100+ tests",
+        "Defined 300+ test cases",
+        "Detected 200+ bugs",
+        "Maintained >90% regression success rate"
+      ]
+    },
+    {
+      "name": "Iberostar Group",
+      "location": "Palma de Mallorca, Spain",
+      "description": "International hotel chain",
+      "position": "Web Programmer & QA Testing Junior",
+      "url": "https://www.iberostar.com",
+      "startDate": "2017-03-01",
+      "endDate": "2020-06-01",
+      "summary": "Manual testing of internal applications, web development for the intranet, and IT Helpdesk support for 4,000+ employees.",
+      "highlights": [
+        "Manual testing of internal applications",
+        "Web development for intranet",
+        "IT Helpdesk support for 4,000+ employees"
+      ]
+    },
+    {
+      "name": "Freelance",
+      "location": "Manacor, Spain",
+      "description": "Independent web development",
+      "position": "Web Developer",
+      "url": "",
+      "startDate": "2017-02-01",
+      "endDate": "2017-09-01",
+      "summary": "Developed 'Time to Meeting' web app, refactored legacy code and designed responsive solutions.",
+      "highlights": [
+        "Developed 'Time to Meeting' web app",
+        "Refactored legacy code",
+        "Designed responsive solutions"
+      ]
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "IES Manacor",
+      "url": "",
+      "area": "Web Application Development",
+      "studyType": "CFGS",
+      "startDate": "2015-01-01",
+      "endDate": "2017-01-01",
+      "score": "",
+      "courses": []
+    }
+  ],
+  "awards": [],
+  "publications": [
+    {
+      "name": "Mock your UI tests with Wiremock",
+      "publisher": "Apiumhub",
+      "releaseDate": "2022-08-18",
+      "url": "https://apiumhub.com/tech-blog-barcelona/mock-your-ui-tests-with-wiremock/",
+      "summary": "Co-authored with Xavier Clemente. How to mock UI tests using Wiremock to improve test stability and speed."
+    },
+    {
+      "name": "Improving the maintenance of your regression suite",
+      "publisher": "Apiumhub",
+      "releaseDate": "2022-06-07",
+      "url": "https://apiumhub.com/tech-blog-barcelona/improving-the-maintenance-of-your-regression-suite/",
+      "summary": "Strategies and techniques to reduce the maintenance burden of automated regression test suites."
+    },
+    {
+      "name": "Supporting your automated tests with Wiremock [Talk]",
+      "publisher": "QA Global Summit 22.2",
+      "releaseDate": "2022-10-01",
+      "url": "https://youtu.be/AbfZrBa0qKM?t=8802",
+      "summary": "Conference talk at QA Global Summit 22.2 explaining how to support automated tests with Wiremock mock services."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Test Automation",
+      "level": "Expert",
+      "keywords": [
+        "Playwright", "Karate", "Appium", "Testcontainers", "Selenium",
+        "Cucumber/Gherkin", "Cypress", "REST Assured"
+      ]
+    },
+    {
+      "name": "Programming Languages",
+      "level": "Advanced",
+      "keywords": [
+        "Java", "Kotlin", "C#", "JavaScript", "TypeScript", "Python", "SQL"
+      ]
+    },
+    {
+      "name": "CI/CD",
+      "level": "Advanced",
+      "keywords": [
+        "Jenkins", "GitLab CI", "Azure DevOps", "GitHub Actions"
+      ]
+    },
+    {
+      "name": "Build Tools",
+      "level": "Advanced",
+      "keywords": [
+        "Gradle", "Maven"
+      ]
+    },
+    {
+      "name": "Other Tools",
+      "level": "Intermediate",
+      "keywords": [
+        "Git", "Docker", "BrowserStack", "Wiremock", "Flyway",
+        "JIRA", "Xray", "TestRail", "Datadog", "LaunchDarkly"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Spanish",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "English",
+      "fluency": "Professional working proficiency"
+    },
+    {
+      "language": "Catalan",
+      "fluency": "Native speaker"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Technology",
+      "keywords": ["AI / ML", "Testing process"]
+    },
+    {
+      "name": "Sports & Hobbies",
+      "keywords": ["Scuba diving", "Formula 1", "Motorcycles"]
+    },
+    {
+      "name": "Entertainment",
+      "keywords": ["Films"]
+    }
+  ],
+  "references": [],
+  "projects": [
+    {
+      "name": "The Unseen Layer",
+      "description": "Personal blog about QA, cinema, Formula 1 and more",
+      "highlights": [
+        "Built with Hugo static site generator",
+        "Deployed on Cloudflare Workers"
+      ],
+      "keywords": ["Hugo", "Blog", "QA", "Cloudflare"],
+      "startDate": "2026-01-01",
+      "endDate": "",
+      "url": "https://theunseenlayer.com",
+      "roles": ["Author", "Developer"],
+      "entity": "",
+      "type": "website"
+    },
+    {
+      "name": "Time to Meeting",
+      "description": "Web app to manage and schedule meetings",
+      "highlights": [
+        "Developed responsive interface",
+        "Refactored legacy codebase"
+      ],
+      "keywords": ["Web Development", "JavaScript", "Responsive Design"],
+      "startDate": "2017-02-01",
+      "endDate": "2017-09-01",
+      "url": "",
+      "roles": ["Developer"],
+      "entity": "Freelance",
+      "type": "application"
+    }
+  ],
+  "meta": {
+    "canonical": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/sample.resume.json",
+    "version": "v1.0.0",
+    "lastModified": "2026-03-30T00:00:00"
+  }
+}
