@@ -45,6 +45,15 @@
           </ul>
 
           {{ with .profiles }}
+            {{ $faIcons := dict
+              "linkedin"   "fa-brands fa-linkedin"
+              "github"     "fa-brands fa-github"
+              "twitter"    "fa-brands fa-x-twitter"
+              "instagram"  "fa-brands fa-instagram"
+              "youtube"    "fa-brands fa-youtube"
+              "mastodon"   "fa-brands fa-mastodon"
+              "bluesky"    "fa-brands fa-bluesky"
+            }}
             <div class="cv-sidebar__profiles">
               {{ range . }}
                 <a href="{{ .url }}" target="_blank" rel="noreferrer me" class="cv-sidebar__profile-link" title="{{ .network }}">
@@ -52,6 +61,13 @@
                   {{ $icon := resources.Get $path }}
                   {{ if $icon }}
                     <span class="cv-sidebar__profile-icon">{{ $icon.Content | safeHTML }}</span>
+                  {{ else }}
+                    {{ $faClass := index $faIcons (lower .network) }}
+                    {{ if $faClass }}
+                      <span class="cv-sidebar__profile-icon cv-sidebar__profile-icon--fa">
+                        <i class="{{ $faClass }}"></i>
+                      </span>
+                    {{ end }}
                   {{ end }}
                   <span class="cv-sidebar__profile-username">{{ .username }}</span>
                 </a>

@@ -3,11 +3,11 @@
   "basics": {
     "name": "Kilian Jiménez Casado",
     "label": "Principal Quality Engineer | AI-Driven Test Automation | QA Architect",
-    "image": "",
+    "image": "/images/profile.jpeg",
     "email": "kilianjc91@gmail.com",
     "phone": "+34 697 36 73 08",
     "url": "https://theunseenlayer.com",
-    "summary": "I'm a Quality Engineering leader and AI-driven test automation specialist with experience designing scalable quality systems for modern product teams.\n\nSince 2017, I've been focused on building automation and quality strategies that enable teams to ship reliable software across web, mobile and API platforms. My work combines deep technical expertise in test automation with a strong focus on engineering culture, CI/CD integration and scalable quality processes.\n\nI've led QA initiatives as a technical leader for small to medium-size teams, helping product organizations evolve from traditional QA approaches to modern Quality Engineering practices where testing, automation and delivery are tightly integrated.\n\nA key focus of my recent work is applying AI to the quality engineering workflow. I designed and built a multi-platform test automation framework (web + native mobile) enhanced with AI agents that support QA workflows end-to-end: requirement refinement and test design, assisted exploratory and manual testing, automated test generation, test maintenance and refactoring, and quality auditing of automation suites.\n\nI'm particularly interested in working with scaleups, product companies and AI-driven organizations that want to rethink how quality engineering works in the era of AI.",
+    "summary": "Soy un líder en Quality Engineering y especialista en automatización de tests impulsada por IA, con experiencia diseñando sistemas de calidad escalables para equipos de producto modernos.\n\nDesde 2017, me he centrado en construir estrategias de automatización y calidad que permiten a los equipos lanzar software fiable en plataformas web, móvil y API. Mi trabajo combina una profunda experiencia técnica en automatización de tests con un fuerte enfoque en la cultura de ingeniería, la integración en CI/CD y los procesos de calidad escalables.\n\nHe liderado iniciativas de QA como responsable técnico en equipos de tamaño pequeño y mediano, ayudando a las organizaciones a evolucionar desde enfoques tradicionales de QA hacia prácticas modernas de Quality Engineering donde los tests, la automatización y la entrega están estrechamente integrados.\n\nUn foco clave de mi trabajo reciente es la aplicación de IA al flujo de trabajo de quality engineering. Diseñé y construí un framework de automatización de tests multiplataforma (web + mobile nativo) mejorado con agentes de IA que dan soporte a los flujos de trabajo de QA de principio a fin: refinamiento de requisitos y diseño de tests, testing exploratorio y manual asistido, generación automatizada de tests, mantenimiento y refactoring de tests, y auditoría de calidad de suites de automatización.\n\nMe interesa especialmente trabajar con scaleups, empresas de producto y organizaciones impulsadas por IA que quieran replantear cómo funciona el quality engineering en la era de la IA.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -31,109 +31,84 @@
   "work": [
     {
       "name": "Plain Concepts",
-      "location": "Remote, Spain",
-      "description": "",
-      "position": "Principal Quality Engineer",
+      "location": "Remoto, España",
+      "description": "Empresa de consultoría tecnológica",
+      "position": "Principal Quality Engineer | Quality Architect",
       "url": "https://www.plainconcepts.com",
-      "startDate": "2024-10-01",
+      "startDate": "2026-01-01",
       "endDate": "",
-      "summary": "Leading quality engineering initiatives combining AI-driven automation with scalable QA strategies. Designing multi-platform test automation frameworks enhanced with AI agents that support QA workflows end-to-end.",
+      "summary": "Liderando iniciativas de quality engineering que combinan automatización impulsada por IA con estrategias de QA escalables. Diseñando frameworks de automatización de tests multiplataforma mejorados con agentes de IA que dan soporte a los flujos de trabajo de QA de principio a fin.",
       "highlights": [
-        "Designed and built a multi-platform test automation framework (web + native mobile) enhanced with AI agents",
-        "AI-assisted workflows: requirement refinement, test design, automated test generation and maintenance",
-        "Driving Quality Engineering culture across product teams",
-        "CI/CD integration and scalable quality processes"
+        "Diseñé y construí un framework de automatización de tests multiplataforma (web + mobile nativo) mejorado con agentes de IA",
+        "Flujos de trabajo asistidos por IA: refinamiento de requisitos, diseño de tests, generación y mantenimiento automatizado de tests",
+        "Impulsando la cultura de Quality Engineering en equipos de producto",
+        "Integración en CI/CD y procesos de calidad escalables"
       ]
     },
     {
       "name": "Apiumhub S.L.",
-      "location": "Remote, Spain",
-      "description": "Isotrol Project",
-      "position": "Senior QA Automation",
-      "url": "https://apiumhub.com",
-      "startDate": "2024-01-01",
-      "endDate": "2024-10-01",
-      "summary": "Created and maintained automation frameworks. Investigated optimal testing strategies. Led QA team and collaborated with business teams.",
-      "highlights": [
-        "Created and maintained automation frameworks",
-        "Investigated optimal testing strategies",
-        "Led QA team and collaborated with business teams"
-      ]
-    },
-    {
-      "name": "Apiumhub S.L.",
-      "location": "Remote, Spain",
-      "description": "Inditex Project",
-      "position": "Senior QA Automation",
-      "url": "https://apiumhub.com",
-      "startDate": "2023-03-01",
-      "endDate": "2024-01-01",
-      "summary": "Identified testing pain points and implemented improvements. Improved testing across SDLC. Defined smoke tests in CI/CD and acceptance tests in release environments.",
-      "highlights": [
-        "Identified testing pain points and implemented improvements",
-        "Improved testing across SDLC",
-        "Defined smoke tests in CI/CD and acceptance tests in release environments"
-      ]
-    },
-    {
-      "name": "Apiumhub S.L.",
-      "location": "Remote, Spain",
-      "description": "Bitpanda Project",
+      "location": "Remoto, España",
+      "description": "Empresa de consultoría tecnológica especializada en arquitectura de software",
       "position": "Senior QA Automation",
       "url": "https://apiumhub.com",
       "startDate": "2021-12-01",
-      "endDate": "2023-03-01",
-      "summary": "Multi-platform automation testing (Android, iOS, Web). Introduced mock services with Wiremock. Conducted workshops and supported the QA community.",
+      "endDate": "2026-01-01",
+      "summary": "Liderazgo técnico de QA en proyectos para clientes de distintos sectores. Diseño e implantación de estrategias de automatización y calidad adaptadas a cada contexto, con especial foco en la integración en CI/CD, la escalabilidad de los frameworks y la evolución de los equipos hacia prácticas modernas de Quality Engineering.",
       "highlights": [
-        "Multi-platform automation testing (Android, iOS, Web)",
-        "Introduced mock services (Wiremock)",
-        "Conducted workshops and supported QA community"
+        "Liderazgo técnico en materia de automatización y procesos de calidad en el proyecto Mango",
+        "Implantación exitosa de un proceso de calidad con tests automatizados en un squad de producto dedicado al programa de fidelización de Mango",
+        "Automatización de tests multiplataforma (Android, iOS, Web) en el proyecto Bitpanda",
+        "Introducción de servicios mock con Wiremock y organización de workshops para la comunidad de QA",
+        "Identificación de puntos de dolor en los tests e implementación de mejoras a lo largo del SDLC en el proyecto Inditex",
+        "Definición de smoke tests en CI/CD y tests de aceptación en entornos de release",
+        "Creación y mantenimiento de frameworks de automatización e investigación de estrategias de testing óptimas en el proyecto Isotrol",
+        "Liderazgo del equipo de QA y colaboración con equipos de negocio"
       ]
     },
     {
       "name": "Cegedim Group",
-      "location": "Remote, Spain",
-      "description": "Healthcare software company",
-      "position": "QA Automation & Manual Tester",
+      "location": "Remoto, España",
+      "description": "Empresa de software sanitario",
+      "position": "QA Automation | Manual Tester",
       "url": "https://www.cegedim.com",
       "startDate": "2020-06-01",
       "endDate": "2021-12-01",
-      "summary": "Automated 100+ tests, defined 300+ test cases, detected 200+ bugs and maintained >90% regression success rate.",
+      "summary": "Automatización de más de 100 tests, definición de más de 300 casos de prueba, detección de más de 200 bugs y mantenimiento de una tasa de éxito en regresión superior al 90%.",
       "highlights": [
-        "Automated 100+ tests",
-        "Defined 300+ test cases",
-        "Detected 200+ bugs",
-        "Maintained >90% regression success rate"
+        "Automatización de más de 100 tests",
+        "Definición de más de 300 casos de prueba",
+        "Detección de más de 200 bugs",
+        "Tasa de éxito en regresión superior al 90%"
       ]
     },
     {
       "name": "Iberostar Group",
-      "location": "Palma de Mallorca, Spain",
-      "description": "International hotel chain",
-      "position": "Web Programmer & QA Testing Junior",
+      "location": "Palma de Mallorca, España",
+      "description": "Cadena hotelera internacional",
+      "position": "Web Programmer | QA Testing Junior",
       "url": "https://www.iberostar.com",
       "startDate": "2017-03-01",
       "endDate": "2020-06-01",
-      "summary": "Manual testing of internal applications, web development for the intranet, and IT Helpdesk support for 4,000+ employees.",
+      "summary": "Testing manual de aplicaciones internas, desarrollo web para la intranet y soporte de IT Helpdesk para más de 4.000 empleados.",
       "highlights": [
-        "Manual testing of internal applications",
-        "Web development for intranet",
-        "IT Helpdesk support for 4,000+ employees"
+        "Testing manual de aplicaciones internas",
+        "Desarrollo web para la intranet",
+        "Soporte de IT Helpdesk para más de 4.000 empleados"
       ]
     },
     {
       "name": "Freelance",
-      "location": "Manacor, Spain",
-      "description": "Independent web development",
+      "location": "Manacor, España",
+      "description": "Desarrollo web independiente",
       "position": "Web Developer",
       "url": "",
       "startDate": "2017-02-01",
       "endDate": "2017-09-01",
-      "summary": "Developed 'Time to Meeting' web app, refactored legacy code and designed responsive solutions.",
+      "summary": "Desarrollo de la app web 'Time to Meeting', refactoring de código legacy y diseño de soluciones responsive.",
       "highlights": [
-        "Developed 'Time to Meeting' web app",
-        "Refactored legacy code",
-        "Designed responsive solutions"
+        "Desarrollo de la app web 'Time to Meeting'",
+        "Refactoring de código legacy",
+        "Diseño de soluciones responsive"
       ]
     }
   ],
@@ -142,7 +117,7 @@
     {
       "institution": "IES Manacor",
       "url": "",
-      "area": "Web Application Development",
+      "area": "Desarrollo de Aplicaciones Web",
       "studyType": "CFGS",
       "startDate": "2015-01-01",
       "endDate": "2017-01-01",
@@ -157,27 +132,27 @@
       "publisher": "Apiumhub",
       "releaseDate": "2022-08-18",
       "url": "https://apiumhub.com/tech-blog-barcelona/mock-your-ui-tests-with-wiremock/",
-      "summary": "Co-authored with Xavier Clemente. How to mock UI tests using Wiremock to improve test stability and speed."
+      "summary": "Coescrito con Xavier Clemente. Cómo hacer mock de los tests de interfaz con Wiremock para mejorar la estabilidad y velocidad de los tests."
     },
     {
       "name": "Improving the maintenance of your regression suite",
       "publisher": "Apiumhub",
       "releaseDate": "2022-06-07",
       "url": "https://apiumhub.com/tech-blog-barcelona/improving-the-maintenance-of-your-regression-suite/",
-      "summary": "Strategies and techniques to reduce the maintenance burden of automated regression test suites."
+      "summary": "Estrategias y técnicas para reducir la carga de mantenimiento de suites de tests de regresión automatizados."
     },
     {
       "name": "Supporting your automated tests with Wiremock [Talk]",
       "publisher": "QA Global Summit 22.2",
       "releaseDate": "2022-10-01",
       "url": "https://youtu.be/AbfZrBa0qKM?t=8802",
-      "summary": "Conference talk at QA Global Summit 22.2 explaining how to support automated tests with Wiremock mock services."
+      "summary": "Charla en la QA Global Summit 22.2 explicando cómo dar soporte a los tests automatizados con servicios mock de Wiremock."
     }
   ],
   "skills": [
     {
       "name": "Test Automation",
-      "level": "Expert",
+      "level": "",
       "keywords": [
         "Playwright", "Karate", "Appium", "Testcontainers", "Selenium",
         "Cucumber/Gherkin", "Cypress", "REST Assured"
@@ -185,28 +160,28 @@
     },
     {
       "name": "Programming Languages",
-      "level": "Advanced",
+      "level": "",
       "keywords": [
         "Java", "Kotlin", "C#", "JavaScript", "TypeScript", "Python", "SQL"
       ]
     },
     {
       "name": "CI/CD",
-      "level": "Advanced",
+      "level": "",
       "keywords": [
         "Jenkins", "GitLab CI", "Azure DevOps", "GitHub Actions"
       ]
     },
     {
       "name": "Build Tools",
-      "level": "Advanced",
+      "level": "",
       "keywords": [
         "Gradle", "Maven"
       ]
     },
     {
       "name": "Other Tools",
-      "level": "Intermediate",
+      "level": "",
       "keywords": [
         "Git", "Docker", "BrowserStack", "Wiremock", "Flyway",
         "JIRA", "Xray", "TestRail", "Datadog", "LaunchDarkly"
@@ -216,39 +191,39 @@
   "languages": [
     {
       "language": "Spanish",
-      "fluency": "Native speaker"
+      "fluency": "Nativo"
     },
     {
       "language": "English",
-      "fluency": "Professional working proficiency"
+      "fluency": "Competencia profesional"
     },
     {
       "language": "Catalan",
-      "fluency": "Native speaker"
+      "fluency": "Nativo"
     }
   ],
   "interests": [
     {
-      "name": "Technology",
-      "keywords": ["AI / ML", "Testing process"]
+      "name": "Tecnología",
+      "keywords": ["AI / ML", "Proceso de testing"]
     },
     {
-      "name": "Sports & Hobbies",
-      "keywords": ["Scuba diving", "Formula 1", "Motorcycles"]
+      "name": "Deportes y aficiones",
+      "keywords": ["Buceo", "Fórmula 1", "Motos"]
     },
     {
-      "name": "Entertainment",
-      "keywords": ["Films"]
+      "name": "Entretenimiento",
+      "keywords": ["Cine"]
     }
   ],
   "references": [],
   "projects": [
     {
       "name": "The Unseen Layer",
-      "description": "Personal blog about QA, cinema, Formula 1 and more",
+      "description": "Blog personal sobre QA, cine, Fórmula 1 y mucho más",
       "highlights": [
-        "Built with Hugo static site generator",
-        "Deployed on Cloudflare Workers"
+        "Construido con el generador de sitios estáticos Hugo",
+        "Desplegado en Cloudflare Workers"
       ],
       "keywords": ["Hugo", "Blog", "QA", "Cloudflare"],
       "startDate": "2026-01-01",
@@ -260,10 +235,10 @@
     },
     {
       "name": "Time to Meeting",
-      "description": "Web app to manage and schedule meetings",
+      "description": "App web para gestionar y programar reuniones",
       "highlights": [
-        "Developed responsive interface",
-        "Refactored legacy codebase"
+        "Desarrollo de interfaz responsive",
+        "Refactoring del código legacy"
       ],
       "keywords": ["Web Development", "JavaScript", "Responsive Design"],
       "startDate": "2017-02-01",

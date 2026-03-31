@@ -254,7 +254,7 @@ body.colorscheme-dark .facts .rating {
 }
 
 .cv-sidebar__name {
-  font-size: 1.2rem;
+  font-size: 1.44rem;
   font-weight: 700;
   text-align: center;
   margin: 0 0 0.3rem;
@@ -266,11 +266,12 @@ body.colorscheme-dark .facts .rating {
 }
 
 .cv-sidebar__label {
-  font-size: 0.85rem;
+  font-size: 1.06rem;
   text-align: center;
   color: $link-color;
   font-weight: 600;
   margin: 0 0 1.2rem;
+  line-height: 1.2em;
 
   body.colorscheme-dark & {
     color: $link-color-dark;
@@ -281,7 +282,7 @@ body.colorscheme-dark .facts .rating {
   list-style: none;
   padding: 0;
   margin: 0 0 1rem;
-  font-size: 0.82rem;
+  font-size: 1.08rem;
 
   li {
     display: flex;
@@ -316,9 +317,10 @@ body.colorscheme-dark .facts .rating {
   display: flex;
   align-items: center;
   gap: 0.6rem;
-  font-size: 0.82rem;
+  font-size: 1.08rem;
   text-decoration: none;
   color: $fg-color;
+  line-height: 1.4;
 
   body.colorscheme-dark & {
     color: $fg-color-dark;
@@ -344,6 +346,11 @@ body.colorscheme-dark .facts .rating {
     height: 16px;
     fill: currentColor;
   }
+
+  &--fa i {
+    font-size: 16px;
+    line-height: 1;
+  }
 }
 
 .cv-sidebar__divider {
@@ -361,7 +368,7 @@ body.colorscheme-dark .facts .rating {
 }
 
 .cv-sidebar__section-title {
-  font-size: 0.78rem;
+  font-size: 0.98rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -381,7 +388,7 @@ body.colorscheme-dark .facts .rating {
   list-style: none;
   padding: 0;
   margin: 0;
-  font-size: 0.82rem;
+  font-size: 1.08rem;
 
   li {
     margin-bottom: 0.35rem;
@@ -396,17 +403,26 @@ body.colorscheme-dark .facts .rating {
 }
 
 .cv-summary {
-  font-size: 0.95rem;
-  line-height: 1.7;
+  font-size: 1.16rem;
+  line-height: 1.75;
   color: $fg-color;
   border-left: 3px solid $link-color;
   padding-left: 1rem;
   margin-bottom: 2rem;
-  font-style: italic;
+
+  p {
+    margin: 0 0 0.9rem;
+    &:last-child { margin-bottom: 0; }
+  }
 
   body.colorscheme-dark & {
     color: $fg-color-dark;
     border-left-color: $link-color-dark;
+  }
+
+  @media (max-width: 600px) {
+    font-size: 1.12rem;
+    padding-left: 0.75rem;
   }
 }
 
@@ -415,7 +431,7 @@ body.colorscheme-dark .facts .rating {
 }
 
 .cv-section__title {
-  font-size: 1rem;
+  font-size: 1.26rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -431,6 +447,10 @@ body.colorscheme-dark .facts .rating {
 
   i {
     margin-right: 0.4em;
+  }
+
+  @media (max-width: 600px) {
+    font-size: 1.14rem;
   }
 }
 
@@ -467,17 +487,21 @@ body.colorscheme-dark .facts .rating {
 
 .cv-item__position {
   font-weight: 700;
-  font-size: 1rem;
+  font-size: 1.2rem;
   color: $alt-fg-color;
 
   body.colorscheme-dark & {
     color: $alt-fg-color-dark;
   }
+
+  @media (max-width: 600px) {
+    font-size: 1.16rem;
+  }
 }
 
 .cv-item__description-tag {
   display: inline-block;
-  font-size: 0.73rem;
+  font-size: 0.94rem;
   background-color: $alt-bg-color;
   border-radius: 4px;
   padding: 0.1rem 0.5rem;
@@ -503,7 +527,7 @@ body.colorscheme-dark .facts .rating {
 }
 
 .cv-item__dates {
-  font-size: 0.8rem;
+  font-size: 1.02rem;
   font-weight: 600;
   color: $link-color;
   white-space: nowrap;
@@ -511,10 +535,15 @@ body.colorscheme-dark .facts .rating {
   body.colorscheme-dark & {
     color: $link-color-dark;
   }
+
+  @media (max-width: 600px) {
+    font-size: 0.98rem;
+    white-space: normal;
+  }
 }
 
 .cv-item__company {
-  font-size: 0.82rem;
+  font-size: 1.06rem;
   color: $fg-color;
   text-align: right;
 
@@ -528,19 +557,27 @@ body.colorscheme-dark .facts .rating {
 }
 
 .cv-item__summary {
-  font-size: 0.88rem;
-  line-height: 1.6;
-  margin: 0.4rem 0;
+  font-size: 1.3rem;
+  line-height: 1.65;
+  margin: 0.5rem 0;
+
+  @media (max-width: 600px) {
+    font-size: 1.3rem;
+  }
 }
 
 .cv-item__highlights {
-  font-size: 0.85rem;
-  margin: 0.5rem 0 0 0;
+  font-size: 1.1rem;
+  margin: 1rem 0 0 0;
   padding-left: 1.2rem;
-  line-height: 1.6;
+  line-height: 1.65;
 
   li {
-    margin-bottom: 0.2rem;
+    margin-bottom: 0.3rem;
+  }
+
+  @media (max-width: 600px) {
+    font-size: 1.1rem;
   }
 }
 
@@ -563,9 +600,9 @@ body.colorscheme-dark .facts .rating {
 }
 
 .cv-skill-group__name {
-  display: block;
+  //display: block;
   font-weight: 700;
-  font-size: 0.9rem;
+  font-size: 1.14rem;
   color: $alt-fg-color;
 
   body.colorscheme-dark & {
@@ -575,7 +612,7 @@ body.colorscheme-dark .facts .rating {
 
 .cv-skill-group__level {
   display: inline-block;
-  font-size: 0.7rem;
+  font-size: 0.9rem;
   font-weight: 600;
   color: $link-color;
   text-transform: uppercase;
@@ -588,8 +625,8 @@ body.colorscheme-dark .facts .rating {
 }
 
 .cv-skill-group__keywords {
-  font-size: 0.8rem;
-  line-height: 1.5;
+  font-size: 1.02rem;
+  line-height: 1.55;
   margin: 0.4rem 0 0;
   color: $fg-color;
 
