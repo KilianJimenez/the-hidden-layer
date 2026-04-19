@@ -74,6 +74,11 @@ $link-color-dark: #42a5f5 !default;
   }
 } 
 
+.post-content img.img-reduced-size {
+  width: 50% !important;
+  height: auto !important;
+}
+
 body.colorscheme-dark .content {
   article {
     .post-content img {
