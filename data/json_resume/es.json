@@ -2,12 +2,12 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
     "name": "Kilian Jiménez Casado",
-    "label": "Principal Quality Engineer | AI-Driven Test Automation | QA Architect",
+    "label": "Quality Architect Engineer | AI-Driven Test Automation",
     "image": "/images/profile.jpeg",
     "email": "kilianjc91@gmail.com",
     "phone": "+34 697 36 73 08",
     "url": "https://theunseenlayer.com",
-    "summary": "Soy un líder en Quality Engineering y especialista en automatización de tests impulsada por IA, con experiencia diseñando sistemas de calidad escalables para equipos de producto modernos.\n\nDesde 2017, me he centrado en construir estrategias de automatización y calidad que permiten a los equipos lanzar software fiable en plataformas web, móvil y API. Mi trabajo combina una profunda experiencia técnica en automatización de tests con un fuerte enfoque en la cultura de ingeniería, la integración en CI/CD y los procesos de calidad escalables.\n\nHe liderado iniciativas de QA como responsable técnico en equipos de tamaño pequeño y mediano, ayudando a las organizaciones a evolucionar desde enfoques tradicionales de QA hacia prácticas modernas de Quality Engineering donde los tests, la automatización y la entrega están estrechamente integrados.\n\nUn foco clave de mi trabajo reciente es la aplicación de IA al flujo de trabajo de quality engineering. Diseñé y construí un framework de automatización de tests multiplataforma (web + mobile nativo) mejorado con agentes de IA que dan soporte a los flujos de trabajo de QA de principio a fin: refinamiento de requisitos y diseño de tests, testing exploratorio y manual asistido, generación automatizada de tests, mantenimiento y refactoring de tests, y auditoría de calidad de suites de automatización.\n\nMe interesa especialmente trabajar con scaleups, empresas de producto y organizaciones impulsadas por IA que quieran replantear cómo funciona el quality engineering en la era de la IA.",
+    "summary": "Soy un Quality Architect Engineering y especialista en automatización de tests impulsada por IA, con experiencia diseñando sistemas de calidad escalables para equipos de producto modernos.\n\nDesde 2017, me he centrado en construir estrategias de automatización y calidad que permiten a los equipos lanzar software fiable en plataformas web, móvil y API. Mi trabajo combina una profunda experiencia técnica en automatización de tests con un fuerte enfoque en la cultura de ingeniería, la integración en CI/CD y los procesos de calidad escalables.\n\nHe liderado iniciativas de QA desde el área técnica en equipos de tamaño pequeño y mediano, ayudando a las organizaciones a evolucionar desde enfoques tradicionales de QA hacia prácticas modernas de Quality Engineering donde los tests, la automatización y la entrega están estrechamente integrados.\n\nUn foco clave de mi trabajo reciente es la aplicación de IA al flujo de trabajo de quality engineering. Diseñé y construí un framework de automatización de tests multiplataforma (web + mobile nativo) mejorado con agentes de IA que dan soporte a los flujos de trabajo de QA de principio a fin: refinamiento de requisitos y diseño de tests, testing exploratorio y manual asistido, generación automatizada de tests, mantenimiento y refactoring de tests, y auditoría de calidad de suites de automatización.\n\nMe interesa especialmente trabajar con scaleups, empresas de producto y organizaciones impulsadas por IA que quieran replantear cómo funciona el quality engineering en la era de la IA.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -33,7 +33,7 @@
       "name": "Plain Concepts",
       "location": "Remoto, España",
       "description": "Empresa de consultoría tecnológica",
-      "position": "Principal Quality Engineer | Quality Architect",
+      "position": "Quality Architect Engineer",
       "url": "https://www.plainconcepts.com",
       "startDate": "2026-01-01",
       "endDate": "",
