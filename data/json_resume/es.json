@@ -173,6 +173,13 @@
       ]
     },
     {
+      "name": "Artificial Intelligence",
+      "level": "",
+      "keywords": [
+        "Prompt Engineering", "Agent Skills", "SDD", "Orquestación de Agentes", "Sub-agentes"
+      ]
+    },
+    {
       "name": "Build Tools",
       "level": "",
       "keywords": [
